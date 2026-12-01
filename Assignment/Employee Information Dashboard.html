@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Information Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .card{
+            margin: 1px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+        }
+        .card-body{
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card-header" style="text-align: center;">
+            <h3>Employee Information Dashboard</h3>
+            <span style="font-size: small;">Overview of employee and project activities</span>
+        </div>
+        <div class="row">
+            <div class="col-12 col-lg-3 col-sm-6">
+                <div class="card bg-primary text-white">
+                    <div class="card-body" style="display: flex; justify-content: space-between;">
+                        <div class="card-text">
+                            <h4>244</h4>
+                            <span>Total employees</span>
+                        </div>
+                        <img src="users-line-solid-full.svg" alt="" width="40px" height="40px">
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="col-12 col-lg-3 col-sm-6">
+                <div class="card bg-info text-white">
+                    <div class="card-body" style="display: flex; justify-content: space-between;">
+                        <div class="card-text">
+                            <h4>21</h4>
+                            <span>Active Projects</span>
+                        </div>
+                        <img src="diagram-project-solid-full.svg" alt="" width="40px" height="40px">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-3 col-sm-6">
+                <div class="card bg-warning text-white">
+                     <div class="card-body" style="display: flex; justify-content: space-between;">
+                        <div class="card-text">
+                            <h4>7</h4>
+                            <span>Pending Tasks</span>
+                        </div>
+                        <img src="x-solid-full.svg" alt="" width="40px" height="40px">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-3 col-sm-6">
+                <div class="card bg-success text-white">
+                     <div class="card-body"style="display: flex; justify-content: space-between;">
+                        <div class="card-text">
+                            <h4>31</h4>
+                            <span>Completed Tasks</span>
+                        </div>
+                        <img src="check-double-solid-full.svg" alt="" width="40px" height="40px">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

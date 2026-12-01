@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Listing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .desc{
+            font-size: x-small;
+            font-style: italic;
+        }
+        .btnn{
+            text-align: center;
+        }
+        .btn{
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .btn:hover{
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .course-name{
+            text-decoration: underline;
+        }
+        .duration{
+            font-size: small;
+        }
+        .card{
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin: 2px;
+        }
+        .card:hover{
+            transform: translateY(-5px);
+             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+        .card-header{
+            font-size: larger;
+            font-weight: bold;
+            border-radius: 20px;
+        }
+        .header{
+            text-align: center;
+        }
+        span{
+            font-size: small;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container bg-light">
+        <div class="row">
+            <div class="header mb-2">
+                <h1 class="text-danger" style="text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.4);">Technobrilliant</h1>
+                <span class="">where your IT journey begins</span>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header text-white bg-secondary">Course 1</div>
+                    <div class="card-body">
+                        <img src="Java-Full-Stack_(1).png" alt="" class="card-img-top">
+                        <div class="card-text course-name">Java Full Stack</div>
+                        <div class="card-text duration">6 months</div>
+                        <div class="card-text fees text-success">Rs. 30,000</div>
+                        <div class="card-text desc">
+                            Master Java, Spring Boot, SQL and frontend technologies to develop enterprise-level applications.
+                        </div>
+                        <div class="btnn"><button class="btn btn-danger text-white">View Details</button></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header text-white bg-secondary">Course 2</div>
+                    <div class="card-body">
+                        <img src="python1.jpg" alt="" class="card-img-top">
+                        <div class="card-text course-name">Python Full Stack</div>
+                        <div class="card-text duration">6 months</div>
+                        <div class="card-text fees text-success">Rs. 25,000</div>
+                        <div class="card-text desc">
+                           Learn Python, Django, databases, HTML, CSS and JavaScript to build complete web applications.
+                        </div>
+                        <div class="btnn"><button class="btn btn-danger text-white">View Details</button></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header text-white bg-secondary">Course 3</div>
+                    <div class="card-body">
+                        <img src="react.png" alt="" class="card-img-top">
+                        <div class="card-text course-name">React JS Development</div>
+                        <div class="card-text duration">3 months</div>
+                        <div class="card-text fees text-success">Rs. 18,000</div>
+                        <div class="card-text desc">
+                           Learn to build fast, interactive and dynamic user interfaces using React and modern JavaScript.
+                        </div>
+                        <div class="btnn"><button class="btn btn-danger text-white">View Details</button></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header text-white bg-secondary">Course 4</div>
+                    <div class="card-body">
+                        <img src="data science.jpg" alt="" class="card-img-top">
+                        <div class="card-text course-name">Data Science and Machine Learning</div>
+                        <div class="card-text duration">6 months</div>
+                        <div class="card-text fees text-success">Rs. 30,000</div>
+                        <div class="card-text desc">
+                           Learn data analysis, Python, machine learning algorithms and predictive modelling.
+                        </div>
+                        <div class="btnn"><button class="btn btn-danger text-white">View Details</button></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header text-white bg-secondary">Course 5</div>
+                    <div class="card-body">
+                        <img src="cloud.jpg" alt="" class="card-img-top">
+                        <div class="card-text course-name">Cloud Computing and AWS</div>
+                        <div class="card-text duration">6 months</div>
+                        <div class="card-text fees text-success">Rs. 25,000</div>
+                        <div class="card-text desc">
+                            Understand cloud infrastructure, AWS services, deployment and scalable cloud applications.
+                        </div>
+                        <div class="btnn"><button class="btn btn-danger text-white">View Details</button></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header text-white bg-secondary">Course 6</div>
+                    <div class="card-body">
+                        <img src="ui.jpg" alt="" class="card-img-top">
+                        <div class="card-text course-name">UI/UX Design</div>
+                        <div class="card-text duration">6 months</div>
+                        <div class="card-text fees text-success">Rs. 40,000</div>
+                        <div class="card-text desc">
+                            Learn user research, wireframing and prototyping to design attractive and user-friendly applications.
+                        </div>
+                        <div class="btnn"><button class="btn btn-danger text-white">View Details</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

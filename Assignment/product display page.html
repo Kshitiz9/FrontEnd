@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Display Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        h1{
+            text-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        .card1{
+            animation-name: title;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            position: relative;
+        }
+        @keyframes title {
+            from{
+                left: 0;
+            }
+            to{
+                left: 100%;
+            }
+        }
+        .card{
+           box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        .card:hover{
+            transform: translateY(-6px);
+        }
+        .btn{
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        .btn:hover{
+            opacity: 0.8;
+        }
+        .product-img{
+            text-align: center;
+        }
+        .product-img{
+            width: 200px;
+            height: 200px;
+        }
+        .card-title{
+            font-weight: bold;
+        }
+        .card-footer{
+            text-align: center;
+            border-radius: 20px;
+        }
+        .card{
+            border-radius: 20px;
+        }
+        .card-body .btn{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+           <div class="card1">
+               <h1>Products</h1>
+           </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="washing machine.avif" alt="" class="card-img-top">
+                        <div class="card-title">Washing Machine</div>
+                        <div class="card-text text-success" style="font-size: large;">₹42,999</div>
+                        <div class="card-text" style="font-size: smaller;">Used to wash clothes, sheets, blankets, etc. on daily basis.</div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                        <button class="btn btn-success">View Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="ac.webp" alt="" class="card-img-top">
+                        <div class="card-title">Air Conditioner</div>
+                        <div class="card-text text-success" style="font-size: large;">₹34,999</div>
+                        <div class="card-text" style="font-size: smaller;">Used for keeping temperature in the room pleasant.</div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                        <button class="btn btn-success">View Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="television.jpg" alt="" class="card-img-top">
+                        <div class="card-title">Television</div>
+                        <div class="card-text text-success" style="font-size: large;">₹49,999</div>
+                        <div class="card-text" style="font-size: smaller;">Used for watching films, news, sports and many more.</div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                        <button class="btn btn-success">View Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="refrigerator.webp" alt="" class="card-img-top">
+                        <div class="card-title">Refrigerator</div>
+                        <div class="card-text text-success" style="font-size: large;">₹72,999</div>
+                        <div class="card-text" style="font-size: smaller;">Used to store food and keep them fresh.</div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                        <button class="btn btn-success">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+</body>
+</html>
